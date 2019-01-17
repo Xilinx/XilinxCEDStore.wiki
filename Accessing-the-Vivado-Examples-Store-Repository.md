@@ -2,7 +2,7 @@ _### Contact Xilinx for how to enable this feature. Write an email to : 'danielm
 
 A Vivado example design needs a board to run in vivado. The board files are present in XilinBoardStore and added as dependency in CED xitem. So user has to do all the commands for board store also.    
 
-# Vivado Tcl Flow to install example designs and dependent board files and set example and board repo path
+# Vivado Tcl Flow to install example designs and dependent board files 
 
 ### Set the download path to the xhub
 ```tcl

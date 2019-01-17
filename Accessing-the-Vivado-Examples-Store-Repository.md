@@ -1,25 +1,28 @@
 _### Contact Xilinx for how to enable this feature. Write an email to : 'danielm@xilinx.com'_
 
-# Vivado Tcl Flow to install boards and set board repo path
+# Vivado Tcl Flow to install example designs and dependent board files and set example and board repo path
 
 ### Set the download path to the xhub
 ```tcl
+set_property LOCAL_ROOT_DIR {/home/my_ced_store} [xhub::get_xstores Vivado_example_project]
 set_property LOCAL_ROOT_DIR {/home/my_board_store} [xhub::get_xstores xilinx_board_store]
 ```
 
 ### Get the initial meta data files
 ```tcl
+xhub::refresh_catalog [xhub::get_xstores Vivado_example_project]
 xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 ```
 
 ### Install all or selected xitems
 ```tcl
 xhub::install [xhub::get_xitems]
-xhub::install [xhub::get_xitems *myboard*]
+xhub::install [xhub::get_xitems *myexample*]
 ```
 
 ### How to access installed board files in project flow ?
 ```tcl
+set_param ced.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores Vivado_example_project]]
 set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx_board_store]]
 ```
 
@@ -35,12 +38,12 @@ report_property [lindex [xhub::get_xitems] 0]
 ### Uninstall all or selected xitems
 ```tcl
 xhub::uninstall [xhub::get_xitems]
-xhub::uninstall [xhub::get_xitems *myboard*]
+xhub::uninstall [xhub::get_xitems *myexample*]
 ```
 
 ### Update all or selected xitems
 ```tcl
 xhub::update [xhub::get_xitems]
-xhub::update [xhub::get_xitems *myboard*]
+xhub::update [xhub::get_xitems *myexample*]
 ```
 ***

@@ -16,7 +16,6 @@ xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 
 ### Install all or selected xitems
 ```tcl
-xhub::install [xhub::get_xitems]
 xhub::install [xhub::get_xitems *myexample*]
 ```
 

@@ -1,6 +1,6 @@
 _### Contact Xilinx for how to enable this feature. Write an email to : 'danielm@xilinx.com'_
 
-A Vivado example design needs a board to run in vivado. The board files are present in XilinBoardStore and added as dependency in CED xitem. So user has to do all the commands for board store also.    
+A Vivado example design needs a board to run in vivado. The board files are present in XilinBoardStore and added as dependency in corresponding CED xitem.    
 
 # Vivado Tcl Flow to install example designs and dependent board files 
 
@@ -26,6 +26,8 @@ xhub::install [xhub::get_xitems *myexample*]
 set_param ced.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores Vivado_example_project]]
 set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx_board_store]]
 ```
+The param ced.repoPaths should point bto the download location where vivado example designs are downloaded. The CED infra will parse the location pointed by ced.repoPaths.
+
 
 # Other Tcl Commands 
 

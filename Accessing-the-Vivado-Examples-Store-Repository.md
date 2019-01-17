@@ -26,7 +26,7 @@ xhub::install [xhub::get_xitems *myexample*]
 set_param ced.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores Vivado_example_project]]
 set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx_board_store]]
 ```
-The param ced.repoPaths should point bto the download location where vivado example designs are downloaded. The CED infra will parse the location pointed by ced.repoPaths.
+The param ced.repoPaths should point to the download location where vivado example designs are downloaded. The CED infra will parse the location pointed by ced.repoPaths and populate example designs in vivado.
 
 
 # Other Tcl Commands 

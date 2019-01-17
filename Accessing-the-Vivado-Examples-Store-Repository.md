@@ -36,13 +36,11 @@ report_property [lindex [xhub::get_xitems] 0]
 
 ### Uninstall all or selected xitems
 ```tcl
-xhub::uninstall [xhub::get_xitems]
 xhub::uninstall [xhub::get_xitems *myexample*]
 ```
 
 ### Update all or selected xitems
 ```tcl
-xhub::update [xhub::get_xitems]
 xhub::update [xhub::get_xitems *myexample*]
 ```
 ***

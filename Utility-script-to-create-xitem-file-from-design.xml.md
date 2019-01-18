@@ -35,8 +35,8 @@ The following fields of xitem json are taken from user :
 The following fields of xitem are indirectly inferred from the board.xml:
 1. contributor in xitem (Based on the vendor name in board xml and company url given by user). 
 
-# Example design has a board dependency from XilinxBoardStore
-In case of example design has a board file from XilinxBoardStore as a dependency . user has to provide the board details to add dependency entry in xitem json.
+## Example design has a board dependency from XilinxBoardStore
+In case of example design has a board file from XilinxBoardStore as a dependency ,user has to provide the board details to add dependency entry in xitem json.
 
 # Commands : 
  

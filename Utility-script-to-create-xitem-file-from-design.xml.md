@@ -13,7 +13,7 @@ The following tags are directly inferred from the design.xml file in to xitem.js
 
   `<DisplayName>MiniZed Evaluation Platform</DisplayName>`
 
-  `<Description>MiniZed~D� is a single-core Zynq 7Z007S development board. This board targets entry-level Zynq developers with a low-cost prototyping platform</Description>`
+  `<Description>MiniZed is a single-core Zynq 7Z007S development board. This board targets entry-level Zynq developers with a low-cost prototyping platform</Description>`
 
 The properties of xitem along with their direct mapping fields in board xml are as follows.
 

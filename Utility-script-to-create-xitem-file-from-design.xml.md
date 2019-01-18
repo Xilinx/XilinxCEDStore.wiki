@@ -39,7 +39,7 @@ The following fields of xitem are indirectly inferred from the board.xml:
  
 `python generate_xitem_json.py -help` (To get the details of arguements for script)
 
-`python generate_xitem_json.py --design_file <path to design.xml> --author <author_name> --company_display_name <company_display_Name> --company_url  <company url> --category  <category of example> --dependency_item <dependent board item name> --dependency_item_store <dependent board store name> --dependency_item_revision <dependent board revision> --output_file <path to output file>
+`python generate_xitem_json.py --design_file <path to design.xml> --author <author_name> --company_display_name <company_display_Name> --company_url  <company url> --category  <category of example> --dependency_item <dependent board item name> --dependency_item_store <dependent board store name> --dependency_item_revision <dependent board revision> --dependency_item_company <dependent board company> --output_file <path to output file>
 `  
 # Version:
 

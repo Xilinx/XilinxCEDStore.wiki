@@ -30,8 +30,6 @@ The following fields of xitem json are taken from user :
 The following fields of xitem are indirectly inferred from the board.xml:
 1. contributor in xitem (Based on the vendor name in board xml and company url given by user). 
 
-
-
 # Commands : 
  
 `python generate_xitem_json.py -help` (To get the details of arguements for script)

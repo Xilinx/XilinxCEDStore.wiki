@@ -4,12 +4,6 @@ A Vivado example design needs a board to run in vivado. The board files are pres
 
 # Vivado Tcl Flow to install example designs and dependent board files 
 
-### Set the download path to the xhub
-```tcl
-set_property LOCAL_ROOT_DIR {/home/my_ced_store} [xhub::get_xstores Vivado_example_project]
-set_property LOCAL_ROOT_DIR {/home/my_board_store} [xhub::get_xstores xilinx_board_store]
-```
-
 ### Get the initial meta data files
 ```tcl
 xhub::refresh_catalog [xhub::get_xstores Vivado_example_project]

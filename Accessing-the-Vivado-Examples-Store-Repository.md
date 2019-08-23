@@ -1,4 +1,3 @@
-_### Contact Xilinx for how to enable this feature. Write an email to : 'cdunlap@xilinx.com’_
 
 A Vivado example design needs a board to run in vivado. The board files are present in XilinBoardStore and added as dependency in corresponding CED xitem.    
 

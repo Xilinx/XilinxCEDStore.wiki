@@ -6,7 +6,7 @@ _In this document, the Git branch can be refereed as *master* or *\<branch\>* bu
 
 ***
 
-### 1. Create and develop your board data file
+### 1. Create and develop your example design
 The expectation is that you have already developed the board data file and are ready to contribute to xilinx board store.
 
 Note: Additional information about Creating new board files can be found inside the [Vivado Design Suite User Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_1/ug986-vivado-tutorial-implementation.pdf)(UG986)

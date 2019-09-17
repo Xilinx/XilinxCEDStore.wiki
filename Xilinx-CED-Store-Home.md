@@ -5,3 +5,10 @@ The CED Store is an open source repository of Example designs designed primarily
 
 To contribute, either by adding a new example design as a xitem, or by modifying an existing xitem, please send an email to:
 xilinx_store_support@xilinx.com
+
+------------------------------
+## User Access to the Xilinx CED Store
+
+[How to use the Xilinx CED Store](Accessing the Vivado Examples Store Repository)
+
+------------------------------

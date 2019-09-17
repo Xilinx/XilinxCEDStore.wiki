@@ -51,15 +51,7 @@ ls ./ced/<MY_COMPANY>/<MY_NEW_EXAMPLE_SHORT_NAME>/xitem.json
 
 ***
 
-### 4. Test your xitem in Vivado ( Optional Step )
-Now before sending your changes in a pull request, optionally you can validate the local changes.
-Below steps ensures that your newly created example xitem gets loaded and detected by the Vivado.
-
-follow :  [Appowner Testing Pull Request](https://github.com/Xilinx/XilinxCEDStore/wiki/Appowner-Testing-Pull-Request)
-
-***
-
-### 5. Submit and Generate a pull request for the changes
+### 4. Submit and Generate a pull request for the changes
 
 ```bash
 cd <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore

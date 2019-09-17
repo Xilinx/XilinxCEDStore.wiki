@@ -9,7 +9,7 @@ xilinx_store_support@xilinx.com
 ------------------------------
 ## User Access to the Xilinx CED Store
 
-[How to use the Xilinx CED Store](Accessing the Vivado Examples Store Repository)
-[How to use the Xilinx Board Store](Accessing-the-Board-Store-Repository)
+[How to use the Xilinx CED Store](Accessing-the-Vivado-Examples-Store-Repository)
+
 
 ------------------------------

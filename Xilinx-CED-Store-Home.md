@@ -14,7 +14,7 @@ xilinx_store_support@xilinx.com
 
 ------------------------------
 
-## How to Contribute a New board data files to the Repository
+## How to Contribute a New Example design to the Repository
 
 [Initial Setup Flow for the Contributor](Initial-Setup-Flow-for-the-Contributor)
 
@@ -38,7 +38,7 @@ xilinx_store_support@xilinx.com
 
 Once a new pull request has been submitted by a contributor, it's the role of the Gate Keeper to notify the App Owner(s) of the pull request.
 
-Most of the pull request will most likely cover a single xitem but it could be that a single pull request covers multiple xitems at once. In this case, each of the App Owners must test and validate their own board.
+Most of the pull request will most likely cover a single xitem but it could be that a single pull request covers multiple xitems at once. In this case, each of the App Owners must test and validate their own example design.
 
 Once the App Owner(s) gave the blessing for the merge, the Gate Keeper can complete the pull request and merge it inside Xilinx repository:
 

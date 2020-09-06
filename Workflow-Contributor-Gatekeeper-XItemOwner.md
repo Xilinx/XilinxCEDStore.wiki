@@ -10,6 +10,8 @@ Updating the xitem revision number is only done by the xitem owner once he/she h
 
 ## The xitem owner is submitting/updating the data/code
 
+[[images/ced_xitem_owner_flowchart.jpg]]
+
 1. The xitem owner clones his GitHub repo in a local area (Windows or Linux)
 
 2. The xitem owner creates/update the revision number inside xitem.json and commit the changes to his/her GitHub repo.
@@ -22,6 +24,8 @@ Updating the xitem revision number is only done by the xitem owner once he/she h
 
 
 ## The contributor is updating the xitem data/code ( When Contributor is not the same as xitem owner )
+
+[[images/ced_xitem_contributor_flowchart.jpg]]
 
 1. The Contributor clones his GitHub repo in a local area (Windows or Linux)
 

@@ -19,13 +19,14 @@ Note: Additional information about Creating new example design can be found insi
 [Setup up the Local Repository](https://github.com/Xilinx/XilinxCEDStore/wiki/Initial-Setup-Flow-for-the-Contributor)
 
 ```bash
-cd <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore
+#Change current working directory to github repository directory
+cd XilinxCEDStore
 #Create a sub-directory for your company
-mkdir <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore/ced/<MY_COMPANY>
+mkdir -p ced/<MY_COMPANY>
 #Create a sub-directory for your newly developed example design
-mkdir <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore/ced/<MY_COMPANY>/<MY_NEW_EXAMPLE_SHORT_NAME>
+mkdir -p ced/<MY_COMPANY>/<MY_NEW_EXAMPLE_SHORT_NAME>
 #Copy your example inside
-cp -r <MY_DEVELOPED_EXAMPLE>/* <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore/ced/<MY_COMPANY>/<MY_NEW_EXAMPLE_SHORT_NAME>/
+cp -R <MY_DEVELOPED_EXAMPLE>/* ced/<MY_COMPANY>/<MY_NEW_EXAMPLE_SHORT_NAME>/
 ```
 
 ***
@@ -40,7 +41,8 @@ To generate a new xitem.json file, use the following python script:
 _Typical Command Usage :_
 
 ```bash
-cd <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore
+#Change current working directory to github repository directory
+cd XilinxCEDStore
 
 #Type 'python ./utility/generate_xitem_json.py --help' for more details.
 
@@ -54,7 +56,7 @@ ls ./ced/<MY_COMPANY>/<MY_NEW_EXAMPLE_SHORT_NAME>/xitem.json
 ### 4. Submit and Generate a pull request for the changes
 
 ```bash
-cd <WORKING_DIR>/MY_GIT_REPO1/XilinxCEDStore
+cd XilinxCEDStore
 git checkout <branch>
 git add .
 git status

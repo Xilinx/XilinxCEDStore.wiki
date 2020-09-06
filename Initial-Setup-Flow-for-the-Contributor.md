@@ -45,24 +45,18 @@ Refer '[Branch-for-Contribution](https://github.com/Xilinx/XilinxCEDStore/wiki/C
 
   On Windows
   ```bash
-  cd <WORKING_DIR>
-  mkdir MY_GIT_REPO1
-  cd MY_GIT_REPO1
   git clone https://github.com/<USER>/XilinxCEDStore.git -b <branch>
   ```
 
   On Linux
   ```bash
-  cd <WORKING_DIR>
-  mkdir MY_GIT_REPO1
-  cd MY_GIT_REPO1
   git clone https://<USER>@github.com/<USER>/XilinxCEDStore.git -b <branch>
   ```
   You will need to enter your github password when prompted.
 
-  Now you have cloned the repo directories under *\<WORKING_DIR\>/MY_GIT_REPO1/XilinxCEDStore*
+  Now you have cloned the repo directories under *XilinxCEDStore*
 
   ```bash
-  cd \<WORKING_DIR\>/MY_GIT_REPO1/XilinxCEDStore
+  cd XilinxCEDStore
   git status
   ```

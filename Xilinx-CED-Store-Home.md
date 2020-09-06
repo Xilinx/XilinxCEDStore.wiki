@@ -42,8 +42,6 @@ Most of the pull request will most likely cover a single xitem but it could be t
 
 Once the App Owner(s) gave the blessing for the merge, the Gate Keeper can complete the pull request and merge it inside Xilinx repository:
 
-[How to merge a pull request after blessing from the App Owner?](Gatekeeper-Merging-Pull-Request)
-
 ------------------------------
 
 ## Frequently Asked Questions

@@ -1,6 +1,12 @@
 
 A Vivado example design needs a board to run in vivado. The board files are present in XilinBoardStore and added as dependency in corresponding CED xitem.    
 
+# Vivado GUI Flow to install example designs and dependent board files
+
+* Go to Tools => XHub Stores…
+
+    [[images/ced_gui.jpg]]
+
 # Vivado Tcl Flow to install example designs and dependent board files 
 
 ### Get the initial meta data files
